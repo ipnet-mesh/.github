@@ -1,12 +1,18 @@
-## Hi there 👋
+## Welcome to IPNet Mesh Network 🌐
 
-<!--
+We're building a decentralized mesh communication network in Ipswich, Suffolk, UK, powered by open-source MeshCore technology and LoRa radios.
 
-**Here are some ideas to get you started:**
+### 🎯 Our Mission
+Establishing resilient, community-driven communication infrastructure that enables long-range mesh networking for everyday use, outdoor activities, and emergency preparedness.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### 🔧 What We Do
+- Deploy and maintain MeshCore/Meshtastic devices across Ipswich
+- Build decentralized communication networks using LoRa technology
+- Foster a local community around mesh networking and open-source communication
+
+### 🌍 Get Involved
+- **Website**: [ipnt.uk](https://ipnt.uk)
+- **Community**: Join our Discord for discussions and updates
+- **Contribute**: Help expand our mesh network or contribute to our open-source projects
+
+*Together, we're discovering the power of decentralized communication.*
